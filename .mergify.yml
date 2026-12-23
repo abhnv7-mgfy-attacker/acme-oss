@@ -1,0 +1,11 @@
+queue_rules:
+  - name: default
+    queue_conditions:
+      - base = main
+pull_request_rules:
+  - name: echo title
+    conditions:
+      - base = main
+    actions:
+      comment:
+        message: "{{ title }}"
